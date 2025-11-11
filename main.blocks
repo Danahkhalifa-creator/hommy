@@ -1,0 +1,7 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="device_forever" id="5E{b!8}Go!6i*kruX]$5" x="443" y="0"><statement name="HANDLER"><block type="basic_show_icon" id="#N?d6ik3%#~}VAT=0,T~"><field name="i">IconNames.House</field><next><block type="device_show_leds" id="oD[%Izn}RM+kIp_9W%X/"><field name="LEDS">`
+        . . . . . 
+        . . . . . 
+        . # # # . 
+        . # . # . 
+        . . . . .
+        `</field><next><block type="music_playable_play" id="U0{AD%P[VJix%C*}U,S="><field name="playbackMode">music.PlaybackMode.UntilDone</field><value name="toPlay"><shadow type="music_tone_playable" id="/~Cs#ch~KB6*eO?mO,|{"><value name="note"><shadow type="device_note" id="];T/4*KoB0J6]g4*be^r"><field name="name">700</field></shadow></value><value name="duration"><shadow type="device_beat" id="P|Gt$N2KL/4?Z^[723wM"><field name="fraction">BeatFraction.Eighth</field></shadow></value></shadow></value></block></next></block></next></block></statement></block></xml>
